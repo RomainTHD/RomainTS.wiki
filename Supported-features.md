@@ -11,14 +11,39 @@
 # Expressions
 
 * function calls
-* binary expressions (see below)
+* TODO: unary operations: `delete, void, typeof, +, -, ~, !, await`
+* arithmetic operations: `**, *, /, %, +, -`
+* relational operations: `<, >, <=, >=`
+  * TODO: `instanceof` and `in`
+* equality operations: `==, !=, ===, !==`
+* TODO: binary bitwise operations: `&, |, ^`
+* TODO: binary logical operations: `&&, ||, ??`
+* TODO: ternary operation
+* assigments: `=`
+  * TODO: "advanced" assignments: `*=, /=, %=, +=, -=, <<=, >>=, >>>=, &=, ^=, |=, **=, &&=, ||=, ??=`
+  * TODO: destructuring assignment: `[a, b] = t, { a, b } = o`
+* TODO: spread operation
+* TODO: comma operation
+* arrow functions
+* variable evaluation
+  * TODO: support hoisting
 
-## Binary expressions
+# Literals
 
-* power
-* multiplication
-* triple equality
-* double equality
-* assignment
-  * support sloppy-mode undeclared variables
-*
+* bigint
+* number
+* string
+* `undefined`
+
+# Types
+
+* `any`
+* functions
+* `number`
+* objects
+* `object`
+* `string`
+* `undefined`
+* unions
+* `void`
+* TODO: literals
