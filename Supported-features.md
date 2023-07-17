@@ -25,7 +25,6 @@
 * TODO: spread operation
 * TODO: comma operation
 * arrow functions
-* arrays
 * variable evaluation
   * TODO: support variable hoisting
 
@@ -35,7 +34,9 @@
 * numbers
 * strings
 * booleans
+* arrays
 * `undefined`, which isn't a literal per se, but a `window` property
+* TODO: object literals
 
 # Types
 
