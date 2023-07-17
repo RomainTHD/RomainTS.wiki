@@ -1,6 +1,4 @@
-# Supported features
-
-## Declarations
+# Declarations
 
 * function declaration
   * infer implicit return type
@@ -10,12 +8,12 @@
   * const
   * undeclared (sloppy-mode only)
 
-## Expressions
+# Expressions
 
 * function calls
 * binary expressions (see below)
 
-### Binary expressions
+## Binary expressions
 
 * power
 * multiplication
