@@ -25,15 +25,17 @@
 * TODO: spread operation
 * TODO: comma operation
 * arrow functions
+* arrays
 * variable evaluation
-  * TODO: support hoisting
+  * TODO: support variable hoisting
 
 # Literals
 
-* bigint
-* number
-* string
-* `undefined`
+* bigints
+* numbers
+* strings
+* booleans
+* `undefined`, which isn't a literal per se, but a `window` property
 
 # Types
 
@@ -46,4 +48,11 @@
 * `undefined`
 * unions
 * `void`
+* arrays
 * TODO: literals
+
+# Config
+
+* disallow unreachable code
+* disable strict mode
+* TODO: no implicit any
