@@ -12,4 +12,4 @@ See the [Visitor pattern Wikipedia page](https://en.wikipedia.org/wiki/Visitor_p
 
 # Status
 
-See the [Status](https://github.com/RomainTHD/RomainTS/wiki/Status) wiki page
+See the [Supported features](https://github.com/RomainTHD/RomainTS/wiki/Supported-features) wiki page
