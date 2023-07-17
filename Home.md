@@ -1,15 +1,15 @@
-# What
+## What
 
 A TypeScript compiler
 
-# Why
+## Why
 
 For fun
 
-# How
+## How
 
 See the [Visitor pattern Wikipedia page](https://en.wikipedia.org/wiki/Visitor_pattern) for the general project pattern
 
-# Status
+## Status
 
-See the [status](https://github.com/RomainTHD/RomainTS/wiki/Status) wiki page
+See the [Status](https://github.com/RomainTHD/RomainTS/wiki/Status) wiki page
