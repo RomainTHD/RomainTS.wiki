@@ -8,6 +8,13 @@
   * const
   * undeclared (sloppy-mode only)
 
+# Statements
+
+* TODO: conditions
+* TODO: switch
+* TODO: for loops
+* TODO: while loops
+
 # Expressions
 
 * function calls
