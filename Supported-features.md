@@ -17,6 +17,9 @@
 
 # Expressions
 
+* object property access
+  * TODO: access property through array notation: `obj["prop"]`
+* array access
 * function calls
 * TODO: unary operations: `delete, void, typeof, +, -, ~, !, await`
 * arithmetic operations: `**, *, /, %, +, -`
@@ -28,7 +31,7 @@
 * TODO: ternary operation
 * assigments: `=`
   * TODO: "advanced" assignments: `*=, /=, %=, +=, -=, <<=, >>=, >>>=, &=, ^=, |=, **=, &&=, ||=, ??=`
-  * TODO: destructuring assignment: `[a, b] = t, { a, b } = o`
+  * TODO: destructuring assignment: `[a, b] = t, { a, b } = obj`
 * TODO: spread operation
 * TODO: comma operation
 * arrow functions
