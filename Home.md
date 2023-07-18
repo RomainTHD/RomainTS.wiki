@@ -6,10 +6,10 @@ A TypeScript compiler
 
 For fun
 
-# How
-
-See the [Visitor pattern Wikipedia page](https://en.wikipedia.org/wiki/Visitor_pattern) for the general project pattern
-
 # Status
 
 See the [Supported features](https://github.com/RomainTHD/RomainTS/wiki/Supported-features) wiki page
+
+# Demo
+
+A live demo will be available at some point
