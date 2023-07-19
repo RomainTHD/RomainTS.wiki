@@ -4,4 +4,6 @@ Re-enable husky
 
 Run testsuite inside TypeScript instead of Python
 
-check https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Operators
+Check https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Operators
+
+Make types immutable!
