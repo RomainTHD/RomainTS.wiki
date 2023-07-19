@@ -54,7 +54,7 @@
 * functions
 * `number`
 * objects
-* `object`
+* TODO: `object`
 * `string`
 * `undefined`
 * unions
