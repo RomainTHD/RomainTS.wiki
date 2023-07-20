@@ -7,6 +7,8 @@
   * var
   * const
   * undeclared (sloppy-mode only)
+* TODO: class
+* TODO: interface
 
 # Statements
 
@@ -40,19 +42,21 @@
 
 # Literals
 
-* bigints
-* numbers
-* strings
-* booleans
 * arrays
-* `undefined`, which isn't a literal per se, but a `window` property
+* bigints
+* booleans
+* numbers
 * TODO: object literals
+* strings
+* `undefined`, which isn't a literal per se, but a `window` property
 
 # Types
 
 * `any`
 * arrays
+* TODO: const literals: `const x: 0 = 0;`
 * functions
+* TODO: generics
 * `never`
 * `number`
 * TODO: `object`
@@ -61,7 +65,6 @@
 * `undefined`
 * unions
 * `void`
-* TODO: const literals: `const x: 0 = 0;`
 
 # Config
 
