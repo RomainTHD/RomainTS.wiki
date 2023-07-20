@@ -10,7 +10,7 @@
 
 # Statements
 
-* TODO: conditions
+* conditions
 * TODO: switch
 * TODO: for loops
 * TODO: while loops
@@ -29,7 +29,7 @@
 * TODO: binary bitwise operations: `&, |, ^`
 * TODO: binary logical operations: `&&, ||, ??`
 * TODO: ternary operation
-* assigments: `=`
+* assignments: `=`
   * TODO: "advanced" assignments: `*=, /=, %=, +=, -=, <<=, >>=, >>>=, &=, ^=, |=, **=, &&=, ||=, ??=`
   * TODO: destructuring assignment: `[a, b] = t, { a, b } = obj`
 * TODO: spread operation
@@ -51,16 +51,17 @@
 # Types
 
 * `any`
+* arrays
 * functions
+* `never`
 * `number`
-* objects
 * TODO: `object`
+* objects
 * `string`
 * `undefined`
 * unions
 * `void`
-* arrays
-* TODO: literals
+* TODO: const literals: `const x: 0 = 0;`
 
 # Config
 
