@@ -46,6 +46,7 @@
 * bigints
 * booleans
 * numbers
+* `null`
 * TODO: object literals
 * strings
 * `undefined`, which isn't a literal per se, but a `window` property
@@ -55,6 +56,7 @@
 * `any`
 * arrays
 * TODO: const literals: `const x: 0 = 0;`
+  * `null` already supported
 * functions
 * TODO: generics
 * `never`
