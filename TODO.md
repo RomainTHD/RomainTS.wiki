@@ -14,3 +14,5 @@ Handle type literals, like `let x: false = false;`
 const x = 1;
 x %= 2;
 ```
+
+testsuite: either use https://github.com/microsoft/dts-gen or `tsc -d --declarationDir dist/lib --declarationMap --emitDeclarationOnly`
