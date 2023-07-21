@@ -28,11 +28,11 @@
 * relational operations: `<, >, <=, >=`
   * TODO: `instanceof` and `in`
 * equality operations: `==, !=, ===, !==`
-* TODO: binary bitwise operations: `&, |, ^`
+* binary bitwise operations: `&, |, ^`
 * TODO: binary logical operations: `&&, ||, ??`
 * TODO: ternary operation
-* assignments: `=, *=, /=, %=, +=, -=`
-  * TODO: "advanced" assignments: `<<=, >>=, >>>=, &=, ^=, |=, **=, &&=, ||=, ??=`
+* assignments: `=, *=, /=, %=, +=, -=, &=, ^=, |=, **=`
+  * TODO: "advanced" assignments: `<<=, >>=, >>>=, &&=, ||=, ??=`
   * TODO: destructuring assignment: `[a, b] = t, { a, b } = obj`
 * TODO: spread operation
 * TODO: comma operation
