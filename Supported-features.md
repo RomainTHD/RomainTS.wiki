@@ -23,7 +23,8 @@
   * TODO: access property through array notation: `obj["prop"]`
 * array access
 * function calls
-* TODO: unary operations: `delete, void, typeof, +, -, ~, !, await`
+* unary operations: `typeof`
+  * TODO: `delete, void, +, -, ~, !, await`
 * arithmetic operations: `**, *, /, %, +, -`
 * relational operations: `<, >, <=, >=`
   * TODO: `instanceof` and `in`
@@ -47,7 +48,7 @@
 * booleans
 * numbers
 * `null`
-* TODO: object literals
+* object literals
 * strings
 * `undefined`, which isn't a literal per se, but a `window` property
 
@@ -55,8 +56,7 @@
 
 * `any`
 * arrays
-* TODO: const literals: `const x: 0 = 0;`
-  * `null` already supported
+* const literals: `const x: 0 = 0;`
 * functions
 * TODO: generics
 * `never`
