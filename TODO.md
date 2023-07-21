@@ -9,3 +9,8 @@ Check https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Operator
 Make types immutable!
 
 Handle type literals, like `let x: false = false;`
+
+```ts
+const x = 1;
+x %= 2;
+```
