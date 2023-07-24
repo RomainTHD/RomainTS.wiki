@@ -18,3 +18,8 @@ testsuite: either use https://github.com/microsoft/dts-gen or `tsc -d --declarat
 ```ts
 0 += 1;
 ```
+
+```ts
+0 + []
+// should be a string
+```
