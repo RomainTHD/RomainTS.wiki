@@ -23,8 +23,8 @@
   * TODO: access property through array notation: `obj["prop"]`
 * array access
 * function calls
-* unary operations: `typeof`
-  * TODO: `delete, void, +, -, ~, !, await`
+* unary operations: `typeof, +, -, ~, !`
+  * TODO: `delete, void, await`
 * arithmetic operations: `**, *, /, %, +, -`
 * relational operations: `<, >, <=, >=`
   * TODO: `instanceof` and `in`
