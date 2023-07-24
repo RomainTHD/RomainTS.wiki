@@ -14,3 +14,7 @@ x %= 2;
 ```
 
 testsuite: either use https://github.com/microsoft/dts-gen or `tsc -d --declarationDir dist/lib --declarationMap --emitDeclarationOnly`
+
+```ts
+0 += 1;
+```
