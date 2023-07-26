@@ -8,7 +8,8 @@
   * const
   * undeclared (sloppy-mode only)
 * TODO: class
-* TODO: interface
+* interface
+  * TODO: inheritance
 
 # Statements
 
@@ -50,7 +51,7 @@
 * `null`
 * object literals
 * strings
-* `undefined`, which isn't a literal per se, but a `window` property
+* `undefined`, which isn't a literal per se, but a `globalThis` property
 
 # Types
 
@@ -64,6 +65,7 @@
 * TODO: `object`
 * objects
 * `string`
+* type reference: `let x: Something;`
 * `undefined`
 * unions
 * `void`
