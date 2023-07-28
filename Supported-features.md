@@ -51,7 +51,7 @@
 * `null`
 * object literals
 * strings
-* `undefined`, which isn't a literal per se, but a `globalThis` property
+* `undefined` (which isn't a literal per se, but a `globalThis` property)
 
 # Types
 
