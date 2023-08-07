@@ -18,7 +18,7 @@
 * TODO: for loops
 * TODO: while loops
 * TODO: try / catch
-* TODO: debugger
+* debugger
 * TODO: import & export
 * TODO: `with`
 * TODO: labels
@@ -54,7 +54,7 @@
 * booleans
 * numbers
 * `null`
-* object literals
+* objects
 * strings
 * `undefined` (which isn't a literal per se, but a `globalThis` property)
 
@@ -71,8 +71,9 @@
 * objects
 * `string`
 * type reference: `let x: Something;`
-* `undefined`
+* `undefined` (again, not really a type, but anyway)
 * unions
+* `unknown`
 * `void`
 
 # Config
