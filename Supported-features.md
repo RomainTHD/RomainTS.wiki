@@ -17,6 +17,11 @@
 * TODO: switch
 * TODO: for loops
 * TODO: while loops
+* TODO: try / catch
+* TODO: debugger
+* TODO: import & export
+* TODO: `with`
+* TODO: labels
 
 # Expressions
 
