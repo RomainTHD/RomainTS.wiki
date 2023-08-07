@@ -22,3 +22,12 @@ Make types immutable
 const x = 1;
 x %= 2;
 ```
+
+---
+
+Lexical declaration cannot appear in a single-statement context
+
+```ts
+if (condition)
+  let i = 0;
+```
