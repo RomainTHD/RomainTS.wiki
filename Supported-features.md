@@ -69,7 +69,7 @@
 * TODO: generics
 * `never`
 * `number`
-* TODO: `object`
+* `object`
 * objects
 * `string`
 * type reference: `let x: Something;`
