@@ -56,7 +56,7 @@
 * booleans
 * numbers
 * `null`
-* TODO: objects
+* objects
 * strings
 * `undefined` (which isn't a literal per se, but a `globalThis` property)
 
@@ -71,6 +71,7 @@
 * `number`
 * `object`
 * objects
+  * TODO: typed key: `{ [k: string]: string }`
 * `string`
 * type reference: `let x: Something;`
 * `undefined` (again, not really a type, but anyway)
