@@ -17,7 +17,8 @@
 * TODO: switch
 * TODO: for loops
 * TODO: while loops
-* TODO: try / catch
+* try / catch / finally
+  * still some issues with edge-cases
 * TODO: `throw`
 * debugger
 * TODO: import & export
