@@ -18,6 +18,8 @@ Check https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Operator
 
 `any` simplification: should the type of `f` be `any` or `any | number`?
 
+update: `any | number` might be more clear
+
 ```ts
 function h(): any {
 }
@@ -28,5 +30,15 @@ function f() {
 	} else {
 		return 0;
 	}
+}
+```
+
+---
+
+check that `g: () => number`
+
+```ts
+function g() {
+	return 0;
 }
 ```
