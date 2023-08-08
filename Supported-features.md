@@ -18,6 +18,7 @@
 * TODO: for loops
 * TODO: while loops
 * TODO: try / catch
+* TODO: `throw`
 * debugger
 * TODO: import & export
 * TODO: `with`
@@ -46,7 +47,6 @@
 * arrow functions
 * variable evaluation
   * TODO: support variable hoisting
-* TODO: `throw`
 
 # Literals
 
