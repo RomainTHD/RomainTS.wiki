@@ -46,6 +46,7 @@
 * arrow functions
 * variable evaluation
   * TODO: support variable hoisting
+* TODO: `throw`
 
 # Literals
 
