@@ -16,14 +16,6 @@ Check https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Operator
 
 ---
 
-Enforce const initializer
-
-```ts
-const x;
-```
-
----
-
 Lexical declaration cannot appear in a single-statement context
 
 ```ts
