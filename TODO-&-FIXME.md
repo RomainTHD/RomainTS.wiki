@@ -27,3 +27,7 @@ function f(): number | undefined {
 	}
 }
 ```
+
+---
+
+Methods dependant on object type, e.g. `Array.prototype.map`, which isn't correctly typed as of right now
