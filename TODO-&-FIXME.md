@@ -12,7 +12,7 @@ testsuite: either use https://github.com/microsoft/dts-gen or `tsc -d --declarat
 
 ---
 
-Check https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Operators
+Check https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference
 
 ---
 
