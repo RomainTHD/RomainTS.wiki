@@ -19,7 +19,7 @@
 * TODO: while loops
 * try / catch / finally
   * still some issues with edge-cases
-* TODO: `throw`
+* throw
 * debugger
 * TODO: import & export
 * TODO: `with`
@@ -31,8 +31,8 @@
   * TODO: access property through array notation: `obj["prop"]`
 * array access
 * function calls
-* unary operations: `typeof, +, -, ~, !`
-  * TODO: `delete, void, await`
+* unary operations: `void, typeof, +, -, ~, !`
+  * TODO: `delete, await`
 * arithmetic operations: `**, *, /, %, +, -`
 * relational operations: `<, >, <=, >=`
   * TODO: `instanceof` and `in`
