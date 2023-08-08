@@ -16,11 +16,10 @@ Check https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Operator
 
 ---
 
-Make types immutable
+Enforce const initializer
 
 ```ts
-const x = 1;
-x %= 2;
+const x;
 ```
 
 ---
