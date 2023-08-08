@@ -33,7 +33,7 @@ if (condition)
 
 ---
 
-Should the type of `f` be `any` or `any | number`?
+`any` simplification: should the type of `f` be `any` or `any | number`?
 
 ```ts
 function h(): any {
