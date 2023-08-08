@@ -42,3 +42,17 @@ function g() {
 	return 0;
 }
 ```
+
+---
+
+Invalid code, should be `number | void`
+
+```ts
+let maybe: any;
+
+function f(): number | undefined {
+	if (maybe) {
+		return 0;
+	}
+}
+```
