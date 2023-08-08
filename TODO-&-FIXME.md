@@ -16,15 +16,6 @@ Check https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Operator
 
 ---
 
-Lexical declaration cannot appear in a single-statement context
-
-```ts
-if (condition)
-	let i = 0;
-```
-
----
-
 `any` simplification: should the type of `f` be `any` or `any | number`?
 
 ```ts
