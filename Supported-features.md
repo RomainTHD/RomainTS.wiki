@@ -56,7 +56,7 @@
 * booleans
 * numbers
 * `null`
-* objects
+* TODO: objects
 * strings
 * `undefined` (which isn't a literal per se, but a `globalThis` property)
 
