@@ -29,5 +29,22 @@ Lexical declaration cannot appear in a single-statement context
 
 ```ts
 if (condition)
-  let i = 0;
+	let i = 0;
+```
+
+---
+
+Should the type of `f` be `any` or `any | number`?
+
+```ts
+function h(): any {
+}
+
+function f() {
+	if (h()) {
+		return h();
+	} else {
+		return 0;
+	}
+}
 ```
