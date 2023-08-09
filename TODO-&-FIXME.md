@@ -35,3 +35,11 @@ Methods dependant on object type, e.g. `Array.prototype.map`, which isn't correc
 ---
 
 Check variables are initialized before use
+
+---
+
+Infer function args
+
+```ts
+let f: (e: number) => number = (e) => e;
+```
