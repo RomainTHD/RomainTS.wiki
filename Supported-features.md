@@ -9,7 +9,7 @@
   * undeclared (sloppy-mode only)
 * TODO: class
 * interface
-  * TODO: inheritance
+  * inheritance support
 
 # Statements
 
