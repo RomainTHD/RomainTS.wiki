@@ -2,6 +2,8 @@
 
 * function declaration
   * infer implicit return type
+  * generic support
+    * TODO: infer generics
 * variable declaration
   * let
   * var
