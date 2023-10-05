@@ -43,3 +43,13 @@ Infer function args
 ```ts
 let f: (e: number) => number = (e) => e;
 ```
+
+---
+
+```ts
+function f<T>(s: T, a: T): T {
+	return a;
+}
+
+let x = f("s", 0); // Should fail
+```
