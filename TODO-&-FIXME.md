@@ -47,6 +47,6 @@ let f: (e: number) => number = (e) => e;
 ---
 
 ```ts
-let f: <T> () => T;
-let x = f(); // <-- `x` is incorrectly typed as `T`
+let f: <T> () => T | undefined;
+let x = f(); // <-- `x` is incorrectly typed as `T | undefined`
 ```
