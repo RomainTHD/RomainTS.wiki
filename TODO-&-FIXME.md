@@ -47,9 +47,6 @@ let f: (e: number) => number = (e) => e;
 ---
 
 ```ts
-function f<T>(s: T, a: T): T {
-	return a;
-}
-
-let x = f("s", 0); // Should fail
+let f: <T> () => T;
+let x = f(); // <-- `x` is incorrectly typed as `T`
 ```
