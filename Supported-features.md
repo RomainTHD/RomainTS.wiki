@@ -30,6 +30,8 @@
 
 * object property access
   * TODO: access property through array notation: `obj["prop"]`
+  * TODO: a small subset of the standard library is available
+    * some support for array generics though
 * array access
 * function calls
 * unary operations: `void, typeof, +, -, ~, !`
