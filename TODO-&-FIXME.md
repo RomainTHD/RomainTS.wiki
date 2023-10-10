@@ -47,6 +47,5 @@ let f: (e: number) => number = (e) => e;
 ---
 
 ```ts
-let f: <T> () => T | undefined;
-let x = f(); // <-- `x` is incorrectly typed as `T | undefined`
+let f: <T> (x: T | undefined) => void; // <-- this will raise an assertion error
 ```
