@@ -15,8 +15,9 @@
 # Statements
 
 * conditions
-* TODO: switch
-* TODO: for loops
+* switch
+* for loops
+  * TODO: for-in loops
 * TODO: while loops
 * try / catch / finally
   * still some issues with edge-cases
@@ -25,6 +26,9 @@
 * TODO: import & export
 * TODO: `with`
 * TODO: labels
+* TODO: continue
+* break
+  * TODO: break label
 
 # Expressions
 
