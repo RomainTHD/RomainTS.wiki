@@ -16,20 +16,6 @@ Check https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference
 
 ---
 
-Invalid code, should be `number | void`
-
-```ts
-let maybe: any;
-
-function f(): number | undefined {
-	if (maybe) {
-		return 0;
-	}
-}
-```
-
----
-
 `Array.prototype.map` isn't correctly typed as of right now
 
 ---
