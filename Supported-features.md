@@ -17,7 +17,7 @@
 * conditions
 * switch
 * for loops
-  * TODO: for-in loops
+  * for / for-of / for-in
 * TODO: while loops
 * try / catch / finally
   * still some issues with edge-cases
