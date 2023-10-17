@@ -23,7 +23,9 @@
   * still some issues with edge-cases
 * throw
 * debugger
-* TODO: import & export
+* import & export
+  * TODO: still a lot of issues
+  * TODO: support named imports, conflicts, exported variables, and node_modules imports
 * TODO: `with`
 * TODO: labels
 * TODO: continue
