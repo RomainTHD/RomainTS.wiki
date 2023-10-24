@@ -24,8 +24,8 @@
 * throw
 * debugger
 * import & export
-  * TODO: still a lot of issues
-  * TODO: support named imports, conflicts, exported variables, and node_modules imports
+  * types, functions, variables
+  * TODO: still a lot of issues: need support for named imports, conflicts, exported namespaces / modules / interfaces, and node_modules imports
 * TODO: `with`
 * TODO: labels
 * TODO: continue
