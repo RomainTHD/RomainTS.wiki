@@ -24,14 +24,6 @@ Check variables are initialized before use
 
 ---
 
-Infer function args
-
-```ts
-let f: (e: number) => number = (e) => e;
-```
-
----
-
 ```ts
 let f: <T> (x: T | undefined) => void; // <-- this will raise an assertion error
 ```
