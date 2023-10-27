@@ -2,7 +2,7 @@
 
 * function declaration
   * infer implicit return type
-  * generic support (explicit and inferred)
+  * generic support (explicit and inferred, defaults, constraints)
 * variable declaration
   * let
   * var
