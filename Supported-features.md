@@ -9,6 +9,8 @@
   * const
   * undeclared (sloppy-mode only)
 * TODO: class
+* enum
+  * TODO: computed values: `enum E { A = 1 + 1 }`
 * interface
   * inheritance support
 
