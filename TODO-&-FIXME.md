@@ -27,3 +27,10 @@ Check variables are initialized before use
 ```ts
 let f: <T> (x: T | undefined) => void; // <-- this will raise an assertion error
 ```
+
+---
+
+```ts
+enum E { X }
+let x = E.X // <-- wrong data type
+```
